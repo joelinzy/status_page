@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 251,
-    "timeDay": 233,
-    "timeWeek": 223,
-    "timeMonth": 242,
+    "timeDay": 210,
+    "timeWeek": 204,
+    "timeMonth": 238,
     "timeYear": 249,
     "dailyMinutesDown": {
       "2026-02-10": 41
@@ -25,16 +25,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "flintgate-backend",
     "status": "up",
-    "uptime": "94.95%",
+    "uptime": "94.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1913,
-    "timeDay": 1813,
-    "timeWeek": 1923,
-    "timeMonth": 1846,
-    "timeYear": 1956,
+    "time": 1911,
+    "timeDay": 1677,
+    "timeWeek": 1886,
+    "timeMonth": 1841,
+    "timeYear": 1959,
     "dailyMinutesDown": {}
   }
 ]
